@@ -16,4 +16,3 @@ print(good_percentage)
 failedButHavePercentageMoreThan60 = df[(df["result"] == "Fail") & 
                                        (df["percentage"] >= 60)]
 print(failedButHavePercentageMoreThan60)
-
