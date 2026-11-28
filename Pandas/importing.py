@@ -7,4 +7,3 @@ print(df)
 df1 = pd.read_json("C:/Coding/Python Learning Journey/Pandas/read_json.json")
 print(df1)
 # Now you can see that the complete data is not printed, to print the complete data, we've to write this command -> print(df.to_string())
-
