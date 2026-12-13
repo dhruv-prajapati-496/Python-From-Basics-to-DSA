@@ -5,5 +5,3 @@ plt.plot([1,2,3],[4,5,7])
 plt.show() # It's an instant line graph
 
 # You can also make line charts, bar charts, scatter plots, Histograms, and pie charts. You can change the appearence. 
-
-print(plt.__version__)
